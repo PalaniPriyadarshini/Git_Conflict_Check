@@ -1,18 +1,13 @@
-\# GitHub Conflict Check
+# GitHub Conflict Check
 
+## Developers
 
+- Student A – Repository Owner
+- Student B – Developer 1
+- Student C – Developer 2
 
-\## Developers
+## Collaborative Changes
 
+Student B updated a change.
 
-
-\- Student A – Repository Owner
-
-\- Student B – Developer 1
-
-\- Student C – Developer 2
-
-
-
-Student B updated a change
-
+Student C had made some changes.
