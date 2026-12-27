@@ -1,7 +1,6 @@
 def register(username, password):
-    print("Registration successful")
-    print("Username:", username)
-
+    print("Updated registration system")
+    print("Registered user:", username)
 
 if __name__ == "__main__":
-    register("newuser", "pass123")
+    register("studentC", "password123")
